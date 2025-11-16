@@ -5,10 +5,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/k3s-io/kine/pkg/endpoint"
-	"github.com/k3s-io/kine/pkg/metrics"
-	"github.com/k3s-io/kine/pkg/signals"
-	"github.com/k3s-io/kine/pkg/version"
+	"github.com/g00ntar/kine/pkg/endpoint"
+	"github.com/g00ntar/kine/pkg/metrics"
+	"github.com/g00ntar/kine/pkg/signals"
+	"github.com/g00ntar/kine/pkg/version"
 	"github.com/sirupsen/logrus"
 	"github.com/urfave/cli/v2"
 )

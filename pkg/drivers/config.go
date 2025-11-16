@@ -3,8 +3,8 @@ package drivers
 import (
 	"time"
 
-	"github.com/k3s-io/kine/pkg/drivers/generic"
-	"github.com/k3s-io/kine/pkg/tls"
+	"github.com/g00ntar/kine/pkg/drivers/generic"
+	"github.com/g00ntar/kine/pkg/tls"
 	"github.com/prometheus/client_golang/prometheus"
 )
 

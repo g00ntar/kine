@@ -6,8 +6,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/k3s-io/kine/pkg/server"
-	"github.com/k3s-io/kine/pkg/util"
+	"github.com/g00ntar/kine/pkg/server"
+	"github.com/g00ntar/kine/pkg/util"
 )
 
 var ErrUnknownDriver = errors.New("unknown driver")

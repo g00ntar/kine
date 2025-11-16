@@ -11,7 +11,7 @@ RUN if [ "${ARCH}" == "amd64" ]; then \
     curl -sL https://raw.githubusercontent.com/golangci/golangci-lint/refs/tags/v1.64.8/install.sh | sh -s -- v1.64.8;  \
     fi
 
-ENV SRC_DIR=/go/src/github.com/k3s-io/kine
+ENV SRC_DIR=/go/src/github.com/g00ntar/kine
 WORKDIR ${SRC_DIR}/
 
 # Validate needs everything in the project, so we separate it out for better caching
@@ -42,7 +42,7 @@ RUN --mount=type=cache,id=gomod,target=/go/pkg/mod \
 
 
 FROM scratch AS binary
-ENV SRC_DIR=/go/src/github.com/k3s-io/kine
+ENV SRC_DIR=/go/src/github.com/g00ntar/kine
 COPY --from=build ${SRC_DIR}/bin /bin
 
 FROM alpine:3.22 AS package
@@ -68,7 +68,7 @@ RUN xx-apk add musl-dev gcc
 # https://github.com/golang/tools/releases/latest
 RUN xx-go install golang.org/x/tools/cmd/goimports@cd70d50baa6daa949efa12e295e10829f3a7bd46
 RUN rm -rf /go/src /go/pkg
-ENV SRC_DIR=/go/src/github.com/k3s-io/kine
+ENV SRC_DIR=/go/src/github.com/g00ntar/kine
 WORKDIR ${SRC_DIR}/
 COPY ./scripts/buildx ./scripts/version ./scripts/
 COPY ./go.mod ./go.sum ./main.go ./
@@ -81,7 +81,7 @@ RUN --mount=type=cache,id=gomod,target=/go/pkg/mod \
 
 
 FROM scratch AS multi-arch-binary
-ENV SRC_DIR=/go/src/github.com/k3s-io/kine
+ENV SRC_DIR=/go/src/github.com/g00ntar/kine
 COPY --from=multi-arch-build ${SRC_DIR}/bin /
 
 FROM alpine:3.22 AS multi-arch-package
@@ -90,7 +90,7 @@ ENV ARCH=${TARGETARCH}
 RUN if [ "${TARGETARCH}" == "arm/v7" ]; then \
     ARCH=arm; \
     fi
-COPY --from=multi-arch-build /go/src/github.com/k3s-io/kine/bin/kine-$ARCH /bin/kine
+COPY --from=multi-arch-build /go/src/github.com/g00ntar/kine/bin/kine-$ARCH /bin/kine
 RUN mkdir /db && chown nobody /db
 VOLUME /db
 EXPOSE 2379/tcp

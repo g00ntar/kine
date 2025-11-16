@@ -7,9 +7,9 @@ import (
 	"strings"
 	"time"
 
-	natsserver "github.com/k3s-io/kine/pkg/drivers/nats/server"
-	"github.com/k3s-io/kine/pkg/tls"
-	"github.com/k3s-io/kine/pkg/util"
+	natsserver "github.com/g00ntar/kine/pkg/drivers/nats/server"
+	"github.com/g00ntar/kine/pkg/tls"
+	"github.com/g00ntar/kine/pkg/util"
 	"github.com/nats-io/jsm.go/natscontext"
 	"github.com/nats-io/nats.go"
 	"github.com/sirupsen/logrus"

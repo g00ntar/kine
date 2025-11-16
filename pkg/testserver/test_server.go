@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/k3s-io/kine/pkg/app"
-	"github.com/k3s-io/kine/pkg/endpoint"
+	"github.com/g00ntar/kine/pkg/app"
+	"github.com/g00ntar/kine/pkg/endpoint"
 	"github.com/sirupsen/logrus"
 	clientv3 "go.etcd.io/etcd/client/v3"
 	"go.etcd.io/etcd/client/v3/kubernetes"

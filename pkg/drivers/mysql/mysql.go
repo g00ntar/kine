@@ -13,12 +13,12 @@ import (
 	"github.com/go-sql-driver/mysql"
 	"github.com/sirupsen/logrus"
 
-	"github.com/k3s-io/kine/pkg/drivers"
-	"github.com/k3s-io/kine/pkg/drivers/generic"
-	"github.com/k3s-io/kine/pkg/logstructured"
-	"github.com/k3s-io/kine/pkg/logstructured/sqllog"
-	"github.com/k3s-io/kine/pkg/server"
-	"github.com/k3s-io/kine/pkg/util"
+	"github.com/g00ntar/kine/pkg/drivers"
+	"github.com/g00ntar/kine/pkg/drivers/generic"
+	"github.com/g00ntar/kine/pkg/logstructured"
+	"github.com/g00ntar/kine/pkg/logstructured/sqllog"
+	"github.com/g00ntar/kine/pkg/server"
+	"github.com/g00ntar/kine/pkg/util"
 )
 
 const (

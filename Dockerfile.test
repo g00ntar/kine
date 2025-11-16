@@ -6,7 +6,7 @@ RUN apk -U add bash coreutils git gcc musl-dev vim less curl wget ca-certificate
 RUN apk -U add docker-cli file findutils py3-pip && \
     pip install --break-system-packages kubernetes termplotlib==v0.3.4
 
-ENV KINE_SOURCE /go/src/github.com/k3s-io/kine/
+ENV KINE_SOURCE /go/src/github.com/g00ntar/kine/
 ENV HOME ${KINE_SOURCE}
 WORKDIR ${KINE_SOURCE}
 

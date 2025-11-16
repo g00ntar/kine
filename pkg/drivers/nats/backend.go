@@ -6,7 +6,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/k3s-io/kine/pkg/server"
+	"github.com/g00ntar/kine/pkg/server"
 	"github.com/nats-io/nats.go"
 	"github.com/nats-io/nats.go/jetstream"
 	"github.com/sirupsen/logrus"

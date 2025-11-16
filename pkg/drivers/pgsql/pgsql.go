@@ -15,13 +15,13 @@ import (
 	"github.com/jackc/pgerrcode"
 	"github.com/jackc/pgx/v5/pgconn"
 	_ "github.com/jackc/pgx/v5/stdlib" // sql driver
-	"github.com/k3s-io/kine/pkg/drivers"
-	"github.com/k3s-io/kine/pkg/drivers/generic"
-	"github.com/k3s-io/kine/pkg/logstructured"
-	"github.com/k3s-io/kine/pkg/logstructured/sqllog"
-	"github.com/k3s-io/kine/pkg/server"
-	"github.com/k3s-io/kine/pkg/tls"
-	"github.com/k3s-io/kine/pkg/util"
+	"github.com/g00ntar/kine/pkg/drivers"
+	"github.com/g00ntar/kine/pkg/drivers/generic"
+	"github.com/g00ntar/kine/pkg/logstructured"
+	"github.com/g00ntar/kine/pkg/logstructured/sqllog"
+	"github.com/g00ntar/kine/pkg/server"
+	"github.com/g00ntar/kine/pkg/tls"
+	"github.com/g00ntar/kine/pkg/util"
 	"github.com/sirupsen/logrus"
 )
 

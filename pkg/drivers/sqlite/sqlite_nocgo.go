@@ -9,9 +9,9 @@ import (
 	"errors"
 	"sync"
 
-	"github.com/k3s-io/kine/pkg/drivers"
-	"github.com/k3s-io/kine/pkg/drivers/generic"
-	"github.com/k3s-io/kine/pkg/server"
+	"github.com/g00ntar/kine/pkg/drivers"
+	"github.com/g00ntar/kine/pkg/drivers/generic"
+	"github.com/g00ntar/kine/pkg/server"
 )
 
 var errNoCgo = errors.New("this binary is built without CGO, sqlite is disabled")

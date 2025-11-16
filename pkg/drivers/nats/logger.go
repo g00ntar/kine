@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/k3s-io/kine/pkg/server"
+	"github.com/g00ntar/kine/pkg/server"
 	"github.com/sirupsen/logrus"
 )
 
